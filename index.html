@@ -7,11 +7,15 @@
 <meta name="description" content="呈禾株式会社は大阪市城東区を拠点に、不動産の保有・運営・賃貸管理を行う会社です。">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:#222;background:#faf9f7;line-height:1.8}
-  header{background:#1a2332;color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+  body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"PingFang SC","Microsoft YaHei",sans-serif;color:#222;background:#faf9f7;line-height:1.8}
+  header{background:#1a2332;color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
   header .logo{font-size:22px;font-weight:700;letter-spacing:.1em}
-  header nav a{color:#cfd8e3;text-decoration:none;margin-left:20px;font-size:14px}
+  header nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  header nav a{color:#cfd8e3;text-decoration:none;font-size:14px}
   header nav a:hover{color:#fff}
+  .lang{display:flex;gap:6px}
+  .lang button{background:transparent;border:1px solid #4a5a70;color:#cfd8e3;border-radius:16px;padding:3px 12px;font-size:13px;cursor:pointer}
+  .lang button.active{background:#b08d4f;border-color:#b08d4f;color:#fff}
   .hero{background:linear-gradient(135deg,#1a2332 0%,#2c3e57 100%);color:#fff;text-align:center;padding:90px 24px}
   .hero h1{font-size:clamp(28px,5vw,44px);letter-spacing:.15em;margin-bottom:16px}
   .hero p{color:#cfd8e3;font-size:16px}
@@ -30,32 +34,109 @@
 </head>
 <body>
 <header>
-  <div class="logo">呈禾株式会社</div>
-  <nav><a href="#business">事業内容</a><a href="#company">会社概要</a></nav>
+  <div class="logo" data-i18n="company">呈禾株式会社</div>
+  <nav>
+    <a href="#business" data-i18n="nav_business">事業内容</a>
+    <a href="#company" data-i18n="nav_company">会社概要</a>
+    <div class="lang">
+      <button data-lang="ja" class="active">日本語</button>
+      <button data-lang="zh">中文</button>
+      <button data-lang="en">English</button>
+    </div>
+  </nav>
 </header>
 <div class="hero">
-  <h1>呈禾株式会社</h1>
-  <p>大阪を拠点に、不動産の保有・運営を行う会社です。</p>
+  <h1 data-i18n="company">呈禾株式会社</h1>
+  <p data-i18n="hero">大阪を拠点に、不動産の保有・運営を行う会社です。</p>
 </div>
 <main>
   <section id="business">
-    <h2>事業内容</h2>
+    <h2 data-i18n="nav_business">事業内容</h2>
     <div class="cards">
-      <div class="card"><h3>不動産投資・保有</h3><p>大阪府内を中心に、収益不動産の取得・保有を行っています。長期保有を前提とした、堅実な運用を心がけています。</p></div>
-      <div class="card"><h3>賃貸運営・管理</h3><p>保有物件の賃貸運営および管理業務を行い、入居者様に安心してお住まいいただける環境づくりに努めています。</p></div>
-      <div class="card"><h3>物件の売買</h3><p>保有不動産の売却および新規取得に関するご相談を受け付けています。条件に合う物件情報がございましたら、お気軽にご連絡ください。</p></div>
+      <div class="card"><h3 data-i18n="b1t">不動産投資・保有</h3><p data-i18n="b1">大阪府内を中心に、収益不動産の取得・保有を行っています。長期保有を前提とした、堅実な運用を心がけています。</p></div>
+      <div class="card"><h3 data-i18n="b2t">賃貸運営・管理</h3><p data-i18n="b2">保有物件の賃貸運営および管理業務を行い、入居者様に安心してお住まいいただける環境づくりに努めています。</p></div>
+      <div class="card"><h3 data-i18n="b3t">物件の売買</h3><p data-i18n="b3">保有不動産の売却および新規取得に関するご相談を受け付けています。条件に合う物件情報がございましたら、お気軽にご連絡ください。</p></div>
     </div>
   </section>
   <section id="company">
-    <h2>会社概要</h2>
+    <h2 data-i18n="nav_company">会社概要</h2>
     <table>
-      <tr><th>会社名</th><td>呈禾株式会社</td></tr>
-      <tr><th>所在地</th><td>〒536-0017 大阪市城東区新喜多東1丁目12-28</td></tr>
-      <tr><th>代表者</th><td>代表取締役 程 智光</td></tr>
-      <tr><th>事業内容</th><td>不動産の保有・運営・賃貸管理・売買</td></tr>
+      <tr><th data-i18n="t_name">会社名</th><td data-i18n="company">呈禾株式会社</td></tr>
+      <tr><th data-i18n="t_addr">所在地</th><td data-i18n="addr">〒536-0017 大阪市城東区新喜多東1丁目12-28</td></tr>
+      <tr><th data-i18n="t_rep">代表者</th><td data-i18n="rep">代表取締役 程 智光</td></tr>
+      <tr><th data-i18n="t_biz">事業内容</th><td data-i18n="biz">不動産の保有・運営・賃貸管理・売買</td></tr>
     </table>
   </section>
 </main>
-<footer>© 呈禾株式会社</footer>
+<footer>© <span data-i18n="company">呈禾株式会社</span></footer>
+<script>
+const I18N = {
+  ja: {
+    title: "呈禾株式会社 | 大阪の不動産投資・運営",
+    company: "呈禾株式会社",
+    nav_business: "事業内容", nav_company: "会社概要",
+    hero: "大阪を拠点に、不動産の保有・運営を行う会社です。",
+    b1t: "不動産投資・保有",
+    b1: "大阪府内を中心に、収益不動産の取得・保有を行っています。長期保有を前提とした、堅実な運用を心がけています。",
+    b2t: "賃貸運営・管理",
+    b2: "保有物件の賃貸運営および管理業務を行い、入居者様に安心してお住まいいただける環境づくりに努めています。",
+    b3t: "物件の売買",
+    b3: "保有不動産の売却および新規取得に関するご相談を受け付けています。条件に合う物件情報がございましたら、お気軽にご連絡ください。",
+    t_name: "会社名", t_addr: "所在地", t_rep: "代表者", t_biz: "事業内容",
+    addr: "〒536-0017 大阪市城東区新喜多東1丁目12-28",
+    rep: "代表取締役 程 智光",
+    biz: "不動産の保有・運営・賃貸管理・売買"
+  },
+  zh: {
+    title: "呈禾株式会社 | 大阪不动产投资与运营",
+    company: "呈禾株式会社",
+    nav_business: "业务内容", nav_company: "公司概要",
+    hero: "以大阪为据点，从事不动产持有与运营的公司。",
+    b1t: "不动产投资与持有",
+    b1: "以大阪府内为中心，收购并持有收益型不动产。以长期持有为前提，注重稳健运营。",
+    b2t: "租赁运营与管理",
+    b2: "负责持有物件的租赁运营与管理工作，努力为租户提供安心舒适的居住环境。",
+    b3t: "物件买卖",
+    b3: "受理持有不动产的出售及新物件收购咨询。如有符合条件的物件信息，欢迎随时联系。",
+    t_name: "公司名称", t_addr: "所在地", t_rep: "代表人", t_biz: "业务内容",
+    addr: "〒536-0017 大阪市城东区新喜多东1丁目12-28",
+    rep: "代表取缔役 程智光",
+    biz: "不动产持有、运营、租赁管理与买卖"
+  },
+  en: {
+    title: "Teika Co., Ltd. | Real Estate Investment & Management in Osaka",
+    company: "Teika Co., Ltd.",
+    nav_business: "Business", nav_company: "Company",
+    hero: "A real estate holding and management company based in Osaka, Japan.",
+    b1t: "Real Estate Investment & Holding",
+    b1: "We acquire and hold income-producing properties, mainly in Osaka Prefecture, with a focus on long-term, steady management.",
+    b2t: "Leasing & Property Management",
+    b2: "We operate and manage our properties, striving to provide tenants with a safe and comfortable living environment.",
+    b3t: "Property Sales & Acquisitions",
+    b3: "We welcome inquiries regarding the sale of our properties and new acquisitions. Please feel free to contact us with suitable opportunities.",
+    t_name: "Company Name", t_addr: "Address", t_rep: "Representative", t_biz: "Business",
+    addr: "1-12-28 Shigitahigashi, Joto-ku, Osaka 536-0017, Japan",
+    rep: "President, Cheng Zhiguang",
+    biz: "Real estate holding, management, leasing and trading"
+  }
+};
+function setLang(lang) {
+  const dict = I18N[lang] || I18N.ja;
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+  document.title = dict.title;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key]) el.textContent = dict[key];
+  });
+  document.querySelectorAll(".lang button").forEach(b =>
+    b.classList.toggle("active", b.dataset.lang === lang));
+  try { localStorage.setItem("lang", lang); } catch (e) {}
+}
+document.querySelectorAll(".lang button").forEach(b =>
+  b.addEventListener("click", () => setLang(b.dataset.lang)));
+let saved = null;
+try { saved = localStorage.getItem("lang"); } catch (e) {}
+if (saved && I18N[saved]) setLang(saved);
+</script>
 </body>
 </html>
