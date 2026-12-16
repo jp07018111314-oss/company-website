@@ -16,7 +16,7 @@
   .lang{display:flex;gap:6px}
   .lang button{background:transparent;border:1px solid #4a5a70;color:#cfd8e3;border-radius:16px;padding:3px 12px;font-size:13px;cursor:pointer}
   .lang button.active{background:#b08d4f;border-color:#b08d4f;color:#fff}
-  .hero{background:linear-gradient(135deg,#1a2332 0%,#2c3e57 100%);color:#fff;text-align:center;padding:90px 24px}
+  .hero{background:linear-gradient(rgba(20,28,42,.62),rgba(20,28,42,.62)),url(images/dotonbori.jpg) center/cover;color:#fff;text-align:center;padding:110px 24px}
   .hero h1{font-size:clamp(28px,5vw,44px);letter-spacing:.15em;margin-bottom:16px}
   .hero p{color:#cfd8e3;font-size:16px}
   main{max-width:900px;margin:0 auto;padding:56px 24px}
@@ -29,6 +29,10 @@
   table{width:100%;border-collapse:collapse;background:#fff}
   th,td{border:1px solid #e6e1d8;padding:14px 18px;text-align:left;font-size:15px}
   th{width:180px;background:#f3efe7;font-weight:600}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .gallery figure{margin:0}
+  .gallery img{width:100%;height:220px;object-fit:cover;border-radius:10px;display:block}
+  .gallery figcaption{font-size:13px;color:#666;text-align:center;padding-top:8px}
   footer{background:#1a2332;color:#8fa0b5;text-align:center;padding:28px 24px;font-size:13px}
 </style>
 </head>
@@ -67,14 +71,22 @@
       <tr><th data-i18n="t_biz">事業内容</th><td data-i18n="biz">不動産の保有・運営・賃貸管理・売買</td></tr>
     </table>
   </section>
+  <section id="gallery">
+    <h2 data-i18n="nav_gallery">大阪</h2>
+    <div class="gallery">
+      <figure><img src="images/dotonbori.jpg" alt="Dotonbori, Osaka"><figcaption data-i18n="g1">道頓堀</figcaption></figure>
+      <figure><img src="images/umeda.jpg" alt="Osaka skyline from Umeda"><figcaption data-i18n="g2">梅田から望む大阪</figcaption></figure>
+      <figure><img src="images/tsutenkaku.jpg" alt="Tsutenkaku, Osaka"><figcaption data-i18n="g3">通天閣・新世界</figcaption></figure>
+    </div>
+  </section>
 </main>
-<footer>© <span data-i18n="company">呈禾株式会社</span></footer>
+<footer>© <span data-i18n="company">呈禾株式会社</span><br><small>Photos: Wikimedia Commons (CC0 / CC BY 4.0)</small></footer>
 <script>
 const I18N = {
   ja: {
     title: "呈禾株式会社 | 大阪の不動産投資・運営",
     company: "呈禾株式会社",
-    nav_business: "事業内容", nav_company: "会社概要",
+    nav_business: "事業内容", nav_company: "会社概要", nav_gallery: "大阪", g1: "道頓堀", g2: "梅田から望む大阪", g3: "通天閣・新世界",
     hero: "大阪を拠点に、不動産の保有・運営を行う会社です。",
     b1t: "不動産投資・保有",
     b1: "大阪府内を中心に、収益不動産の取得・保有を行っています。長期保有を前提とした、堅実な運用を心がけています。",
@@ -90,7 +102,7 @@ const I18N = {
   zh: {
     title: "呈禾株式会社 | 大阪不动产投资与运营",
     company: "呈禾株式会社",
-    nav_business: "业务内容", nav_company: "公司概要",
+    nav_business: "业务内容", nav_company: "公司概要", nav_gallery: "大阪", g1: "道顿堀", g2: "从梅田眺望大阪", g3: "通天阁・新世界",
     hero: "以大阪为据点，从事不动产持有与运营的公司。",
     b1t: "不动产投资与持有",
     b1: "以大阪府内为中心，收购并持有收益型不动产。以长期持有为前提，注重稳健运营。",
@@ -106,7 +118,7 @@ const I18N = {
   en: {
     title: "Teika Co., Ltd. | Real Estate Investment & Management in Osaka",
     company: "Teika Co., Ltd.",
-    nav_business: "Business", nav_company: "Company",
+    nav_business: "Business", nav_company: "Company", nav_gallery: "Osaka", g1: "Dotonbori", g2: "Osaka from Umeda", g3: "Tsutenkaku, Shinsekai",
     hero: "A real estate holding and management company based in Osaka, Japan.",
     b1t: "Real Estate Investment & Holding",
     b1: "We acquire and hold income-producing properties, mainly in Osaka Prefecture, with a focus on long-term, steady management.",
