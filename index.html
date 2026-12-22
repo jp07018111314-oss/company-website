@@ -33,6 +33,17 @@
   .gallery figure{margin:0}
   .gallery img{width:100%;height:220px;object-fit:cover;border-radius:10px;display:block}
   .gallery figcaption{font-size:13px;color:#666;text-align:center;padding-top:8px}
+  .lead{background:#fff;border:1px solid #e6e1d8;border-radius:10px;padding:30px;font-size:15px;color:#444}
+  .lead p{margin-bottom:14px}
+  .lead .sign{text-align:right;margin:18px 0 0;color:#222}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+  .step{background:#fff;border:1px solid #e6e1d8;border-radius:10px;padding:22px 18px;text-align:center}
+  .step .num{display:inline-block;background:#b08d4f;color:#fff;border-radius:50%;width:34px;height:34px;line-height:34px;font-weight:700;margin-bottom:10px}
+  .step h3{font-size:15px;margin-bottom:8px;color:#1a2332}
+  .step p{font-size:13px;color:#555;text-align:left}
+  .faq details{background:#fff;border:1px solid #e6e1d8;border-radius:10px;padding:18px 22px;margin-bottom:14px}
+  .faq summary{cursor:pointer;font-weight:600;color:#1a2332}
+  .faq details p{font-size:14px;color:#555;margin-top:10px}
   footer{background:#1a2332;color:#8fa0b5;text-align:center;padding:28px 24px;font-size:13px}
 </style>
 </head>
@@ -41,7 +52,10 @@
   <div class="logo" data-i18n="company">呈禾株式会社</div>
   <nav>
     <a href="#business" data-i18n="nav_business">事業内容</a>
+    <a href="#message" data-i18n="nav_message">代表挨拶</a>
+    <a href="#flow" data-i18n="nav_flow">取引の流れ</a>
     <a href="#company" data-i18n="nav_company">会社概要</a>
+    <a href="#faq" data-i18n="nav_faq">よくあるご質問</a>
     <div class="lang">
       <button data-lang="ja" class="active">日本語</button>
       <button data-lang="zh">中文</button>
@@ -62,14 +76,55 @@
       <div class="card"><h3 data-i18n="b3t">物件の売買</h3><p data-i18n="b3">保有不動産の売却および新規取得に関するご相談を受け付けています。条件に合う物件情報がございましたら、お気軽にご連絡ください。</p></div>
     </div>
   </section>
+  <section id="philosophy">
+    <h2 data-i18n="nav_philosophy">私たちの考え方</h2>
+    <div class="cards">
+      <div class="card"><h3 data-i18n="p1t">長期保有・堅実運営</h3><p data-i18n="p1">短期的な売買益ではなく、長期保有を前提に物件を選び、安定した賃貸運営を積み重ねることを基本としています。</p></div>
+      <div class="card"><h3 data-i18n="p2t">大阪に根ざした運営</h3><p data-i18n="p2">拠点のある大阪府内を中心に、地域の賃貸需要や街の変化を見ながら、身の丈に合った規模で事業を行っています。</p></div>
+      <div class="card"><h3 data-i18n="p3t">誠実な取引</h3><p data-i18n="p3">物件の状態や条件は正直にお伝えし、無理な取引はいたしません。お取引の相手様と長くお付き合いできる関係を大切にしています。</p></div>
+    </div>
+  </section>
+  <section id="message">
+    <h2 data-i18n="nav_message">代表挨拶</h2>
+    <div class="lead">
+      <p data-i18n="msg1">呈禾株式会社のホームページをご覧いただき、ありがとうございます。当社は大阪市城東区を拠点に、不動産の保有・運営・賃貸管理・売買を行っております。</p>
+      <p data-i18n="msg2">不動産は、入居者様の暮らしと、地域の街並みに長く関わる資産です。当社は長期保有と堅実な運営を心がけ、一つひとつの物件と丁寧に向き合ってまいります。物件の売買や運営に関するご相談がございましたら、お気軽にお声がけください。</p>
+      <p class="sign"><span data-i18n="rep">代表取締役 程 智光</span></p>
+    </div>
+  </section>
+  <section id="flow">
+    <h2 data-i18n="nav_flow">取引の流れ</h2>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3 data-i18n="f1t">お問い合わせ</h3><p data-i18n="f1">物件情報やご相談内容をお知らせください。</p></div>
+      <div class="step"><span class="num">2</span><h3 data-i18n="f2t">条件の確認</h3><p data-i18n="f2">物件の概要、賃貸状況、ご希望の条件を確認いたします。</p></div>
+      <div class="step"><span class="num">3</span><h3 data-i18n="f3t">現地確認</h3><p data-i18n="f3">必要に応じて現地を拝見し、建物や周辺環境を確認いたします。</p></div>
+      <div class="step"><span class="num">4</span><h3 data-i18n="f4t">条件協議・契約</h3><p data-i18n="f4">価格や引渡し時期などの条件を協議し、合意のうえで契約を締結いたします。</p></div>
+      <div class="step"><span class="num">5</span><h3 data-i18n="f5t">決済・引渡し</h3><p data-i18n="f5">決済と物件の引渡しを行い、その後の運営へとつなげてまいります。</p></div>
+    </div>
+  </section>
   <section id="company">
     <h2 data-i18n="nav_company">会社概要</h2>
     <table>
       <tr><th data-i18n="t_name">会社名</th><td data-i18n="company">呈禾株式会社</td></tr>
       <tr><th data-i18n="t_addr">所在地</th><td data-i18n="addr">〒536-0017 大阪市城東区新喜多東1丁目12-28</td></tr>
       <tr><th data-i18n="t_rep">代表者</th><td data-i18n="rep">代表取締役 程 智光</td></tr>
+      <tr><th data-i18n="t_cap">資本金</th><td data-i18n="cap">3,000万円</td></tr>
       <tr><th data-i18n="t_biz">事業内容</th><td data-i18n="biz">不動産の保有・運営・賃貸管理・売買</td></tr>
+      <tr><th data-i18n="t_area">事業エリア</th><td data-i18n="area">大阪府内を中心とする関西エリア</td></tr>
     </table>
+  </section>
+  <section id="access">
+    <h2 data-i18n="nav_access">アクセス</h2>
+    <div class="lead">
+      <p data-i18n="addr">〒536-0017 大阪市城東区新喜多東1丁目12-28</p>
+      <p data-i18n="access_note">ご来社の際は、事前にご連絡のうえお越しください。</p>
+    </div>
+  </section>
+  <section id="faq" class="faq">
+    <h2 data-i18n="nav_faq">よくあるご質問</h2>
+    <details><summary data-i18n="q1">どのような物件を扱っていますか？</summary><p data-i18n="a1">大阪府内を中心に、賃貸住宅などの収益不動産の保有・運営を行っています。物件の売却や取得に関するご相談も受け付けています。</p></details>
+    <details><summary data-i18n="q2">物件の売却を相談できますか？</summary><p data-i18n="a2">はい。物件の概要やご希望の条件をお知らせいただければ、検討のうえご回答いたします。条件が合わない場合は、その旨を正直にお伝えいたします。</p></details>
+    <details><summary data-i18n="q3">入居に関する問い合わせはできますか？</summary><p data-i18n="a3">保有物件の募集状況は時期により異なります。空室の有無や条件については、個別にお問い合わせください。</p></details>
   </section>
   <section id="gallery">
     <h2 data-i18n="nav_gallery">大阪</h2>
@@ -91,13 +146,29 @@ const I18N = {
     b1t: "不動産投資・保有",
     b1: "大阪府内を中心に、収益不動産の取得・保有を行っています。長期保有を前提とした、堅実な運用を心がけています。",
     b2t: "賃貸運営・管理",
-    b2: "保有物件の賃貸運営および管理業務を行い、入居者様に安心してお住まいいただける環境づくりに努めています。",
+    b2: "保有物件の賃貸運営・管理を自社で行い、入居者様への対応、共用部の維持管理、修繕の手配など、日常の運営業務に代表者自らが携わっています。",
     b3t: "物件の売買",
     b3: "保有不動産の売却および新規取得に関するご相談を受け付けています。条件に合う物件情報がございましたら、お気軽にご連絡ください。",
     t_name: "会社名", t_addr: "所在地", t_rep: "代表者", t_biz: "事業内容",
     addr: "〒536-0017 大阪市城東区新喜多東1丁目12-28",
     rep: "代表取締役 程 智光",
-    biz: "不動産の保有・運営・賃貸管理・売買"
+    biz: "収益不動産の取得・保有、賃貸運営・管理（入居者対応・修繕手配等）、不動産売買",
+    nav_message: "代表挨拶", nav_flow: "取引の流れ", nav_faq: "よくあるご質問", nav_philosophy: "私たちの考え方", nav_access: "アクセス",
+    p1t: "長期保有・堅実運営", p1: "短期的な売買益ではなく、長期保有を前提に物件を選び、安定した賃貸運営を積み重ねることを基本としています。",
+    p2t: "大阪に根ざした運営", p2: "拠点のある大阪府内を中心に、地域の賃貸需要や街の変化を見ながら、身の丈に合った規模で事業を行っています。",
+    p3t: "誠実な取引", p3: "物件の状態や条件は正直にお伝えし、無理な取引はいたしません。お取引の相手様と長くお付き合いできる関係を大切にしています。",
+    msg1: "呈禾株式会社のホームページをご覧いただき、ありがとうございます。当社は大阪市城東区を拠点に、不動産の保有・運営・賃貸管理・売買を行っております。",
+    msg2: "不動産は、入居者様の暮らしと、地域の街並みに長く関わる資産です。当社では、収益不動産の取得判断から賃貸運営、入居者様への対応、修繕の手配に至るまで、代表者である私自らが日本国内で日々管理・運営しております。長期保有と堅実な運営を心がけ、一つひとつの物件と丁寧に向き合ってまいります。物件の売買や運営に関するご相談がございましたら、お気軽にお声がけください。",
+    f1t: "お問い合わせ", f1: "物件情報やご相談内容をお知らせください。",
+    f2t: "条件の確認", f2: "物件の概要、賃貸状況、ご希望の条件を確認いたします。",
+    f3t: "現地確認", f3: "必要に応じて現地を拝見し、建物や周辺環境を確認いたします。",
+    f4t: "条件協議・契約", f4: "価格や引渡し時期などの条件を協議し、合意のうえで契約を締結いたします。",
+    f5t: "決済・引渡し", f5: "決済と物件の引渡しを行い、その後の運営へとつなげてまいります。",
+    t_cap: "資本金", cap: "3,000万円", t_area: "事業エリア", area: "大阪府内を中心とする関西エリア",
+    access_note: "ご来社の際は、事前にご連絡のうえお越しください。",
+    q1: "どのような物件を扱っていますか？", a1: "大阪府内を中心に、賃貸住宅などの収益不動産の保有・運営を行っています。物件の売却や取得に関するご相談も受け付けています。",
+    q2: "物件の売却を相談できますか？", a2: "はい。物件の概要やご希望の条件をお知らせいただければ、検討のうえご回答いたします。条件が合わない場合は、その旨を正直にお伝えいたします。",
+    q3: "入居に関する問い合わせはできますか？", a3: "保有物件の募集状況は時期により異なります。空室の有無や条件については、個別にお問い合わせください。"
   },
   zh: {
     title: "呈禾株式会社 | 大阪不动产投资与运营",
@@ -107,13 +178,29 @@ const I18N = {
     b1t: "不动产投资与持有",
     b1: "以大阪府内为中心，收购并持有收益型不动产。以长期持有为前提，注重稳健运营。",
     b2t: "租赁运营与管理",
-    b2: "负责持有物件的租赁运营与管理工作，努力为租户提供安心舒适的居住环境。",
+    b2: "自社负责持有物件的租赁运营与管理，代表人亲自参与租户对应、公共区域维护、修缮安排等日常运营工作。",
     b3t: "物件买卖",
     b3: "受理持有不动产的出售及新物件收购咨询。如有符合条件的物件信息，欢迎随时联系。",
     t_name: "公司名称", t_addr: "所在地", t_rep: "代表人", t_biz: "业务内容",
     addr: "〒536-0017 大阪市城东区新喜多东1丁目12-28",
     rep: "代表取缔役 程智光",
-    biz: "不动产持有、运营、租赁管理与买卖"
+    biz: "收益不动产收购与持有、租赁运营与管理（租户对应、修缮安排等）、不动产买卖",
+    nav_message: "代表致辞", nav_flow: "交易流程", nav_faq: "常见问题", nav_philosophy: "经营理念", nav_access: "交通与地址",
+    p1t: "长期持有・稳健运营", p1: "不追求短期买卖收益，以长期持有为前提选择物件，踏实积累稳定的租赁运营。",
+    p2t: "扎根大阪运营", p2: "以据点所在的大阪府内为中心，关注当地租赁需求与街区变化，以与自身规模相称的方式开展业务。",
+    p3t: "诚信交易", p3: "如实告知物件状态与条件，不做勉强的交易，珍惜与交易对方的长期关系。",
+    msg1: "感谢您浏览呈禾株式会社的网站。本公司以大阪市城东区为据点，从事不动产的持有、运营、租赁管理与买卖。",
+    msg2: "不动产是与租户生活和街区风貌长期相关的资产。本公司从收益不动产的收购判断，到租赁运营、租户对应、修缮安排，均由代表人本人在日本国内日常管理运营。我们注重长期持有与稳健运营，认真对待每一处物件。如有物件买卖或运营方面的咨询，欢迎随时联系。",
+    f1t: "咨询", f1: "请告知物件信息或咨询内容。",
+    f2t: "确认条件", f2: "确认物件概要、租赁状况及您希望的条件。",
+    f3t: "现场确认", f3: "根据需要到现场查看建筑及周边环境。",
+    f4t: "协商条件・签约", f4: "协商价格、交付时期等条件，达成一致后签订合同。",
+    f5t: "结算・交付", f5: "完成结算与物件交付，并衔接后续运营。",
+    t_cap: "注册资本", cap: "3,000万日元", t_area: "业务区域", area: "以大阪府内为中心的关西地区",
+    access_note: "来访前请提前联系。",
+    q1: "经营什么样的物件？", a1: "以大阪府内为中心，持有并运营租赁住宅等收益型不动产，也受理物件出售与收购咨询。",
+    q2: "可以咨询出售物件吗？", a2: "可以。请告知物件概要与希望条件，我们研究后答复；条件不合时也会如实告知。",
+    q3: "可以咨询入住吗？", a3: "持有物件的招租情况随时期而异，空室与条件请个别咨询。"
   },
   en: {
     title: "Teika Co., Ltd. | Real Estate Investment & Management in Osaka",
@@ -123,13 +210,29 @@ const I18N = {
     b1t: "Real Estate Investment & Holding",
     b1: "We acquire and hold income-producing properties, mainly in Osaka Prefecture, with a focus on long-term, steady management.",
     b2t: "Leasing & Property Management",
-    b2: "We operate and manage our properties, striving to provide tenants with a safe and comfortable living environment.",
+    b2: "We manage our properties in-house. The president is personally involved in day-to-day operations, including tenant relations, common-area upkeep and arranging repairs.",
     b3t: "Property Sales & Acquisitions",
     b3: "We welcome inquiries regarding the sale of our properties and new acquisitions. Please feel free to contact us with suitable opportunities.",
     t_name: "Company Name", t_addr: "Address", t_rep: "Representative", t_biz: "Business",
     addr: "1-12-28 Shigitahigashi, Joto-ku, Osaka 536-0017, Japan",
     rep: "President, Cheng Zhiguang",
-    biz: "Real estate holding, management, leasing and trading"
+    biz: "Acquisition and holding of income-producing real estate; leasing operations and management (tenant relations, repairs, etc.); property trading",
+    nav_message: "Message", nav_flow: "How We Work", nav_faq: "FAQ", nav_philosophy: "Our Approach", nav_access: "Access",
+    p1t: "Long-Term, Steady Management", p1: "Rather than seeking short-term trading gains, we select properties for long-term holding and build stable rental operations.",
+    p2t: "Rooted in Osaka", p2: "Based in Osaka Prefecture, we operate at a scale suited to our company while watching local rental demand and neighborhood change.",
+    p3t: "Honest Dealing", p3: "We describe property conditions and terms honestly and do not force transactions. We value long-term relationships with our counterparties.",
+    msg1: "Thank you for visiting the website of Teika Co., Ltd. Based in Joto-ku, Osaka, we hold, operate, lease, manage and trade real estate.",
+    msg2: "Real estate is an asset tied for years to tenants' lives and to the character of a neighborhood. At our company, I personally handle day-to-day management in Japan, from acquisition decisions on income-producing properties to leasing operations, tenant relations and arranging repairs. We focus on long-term holding and steady management, treating each property with care. Please feel free to contact us about property sales, acquisitions or operations.",
+    f1t: "Inquiry", f1: "Please share property details or the nature of your inquiry.",
+    f2t: "Reviewing Terms", f2: "We review the property outline, leasing status and your desired terms.",
+    f3t: "Site Visit", f3: "Where needed, we visit the property to check the building and surroundings.",
+    f4t: "Negotiation & Contract", f4: "We agree on price, handover timing and other terms, then sign the contract.",
+    f5t: "Settlement & Handover", f5: "We complete settlement and handover, and move on to ongoing operations.",
+    t_cap: "Capital", cap: "JPY 30 million", t_area: "Service Area", area: "Kansai region, centered on Osaka Prefecture",
+    access_note: "Please contact us in advance before visiting.",
+    q1: "What properties do you handle?", a1: "We hold and operate income-producing properties such as rental housing, mainly in Osaka Prefecture. We also welcome inquiries about property sales and acquisitions.",
+    q2: "Can I consult you about selling a property?", a2: "Yes. Please share the property outline and your desired terms; we will review and respond. If the terms do not fit, we will say so honestly.",
+    q3: "Can I ask about vacancies?", a3: "Availability varies by period. Please inquire individually about vacancies and terms."
   }
 };
 function setLang(lang) {
